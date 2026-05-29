@@ -1,0 +1,16 @@
+PROJECT_TREE.txt
+README.md
+main.py
+requirements.txt
+run_game.bat
+run_game.sh
+src/__init__.py
+src/config.py
+src/core/__init__.py
+src/core/animation.py
+src/core/assets.py
+src/entities.py
+src/game.py
+src/ui.py
+src/world.py
+assets/tiny_swords/  (seluruh asset Tiny Swords Free Pack)

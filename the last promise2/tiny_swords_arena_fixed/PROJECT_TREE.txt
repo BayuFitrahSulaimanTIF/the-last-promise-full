@@ -1,0 +1,19 @@
+tiny_swords_arena_fixed/
+├── main.py
+├── requirements.txt
+├── run_game.bat
+├── run_game.sh
+├── README.md
+├── PROJECT_TREE.txt
+├── src/
+│   ├── config.py
+│   ├── game.py
+│   ├── world.py
+│   ├── entities.py
+│   ├── ui.py
+│   └── core/
+│       ├── assets.py
+│       └── animation.py
+└── assets/
+    └── tiny_swords/
+        └── asset Tiny Swords Free Pack
