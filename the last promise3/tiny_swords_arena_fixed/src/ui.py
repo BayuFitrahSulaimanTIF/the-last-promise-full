@@ -64,9 +64,9 @@ class MenuView:
         pygame.draw.rect(overlay, (74, 54, 34, 180), panel, 4, border_radius=28)
         surface.blit(overlay, (0, 0))
 
-        title = title_font.render("Tiny Swords Arena", True, (58, 43, 31))
+        title = title_font.render("THE LAST PROMISE", True, (58, 43, 31))
         surface.blit(title, title.get_rect(center=(center_x, panel.top + 55)))
-        sub = font.render("Fixed Collision Map Edition", True, (106, 74, 42))
+        sub = font.render("Dungeon Adventure", True, (106, 74, 42))
         surface.blit(sub, sub.get_rect(center=(center_x, panel.top + 100)))
 
         button_rect = pygame.Rect(0, 0, 286, 64)
@@ -74,10 +74,10 @@ class MenuView:
         pygame.draw.rect(surface, (62, 142, 183), button_rect, border_radius=18)
         pygame.draw.rect(surface, (31, 78, 104), button_rect, 4, border_radius=18)
         pygame.draw.rect(surface, (255, 255, 255), button_rect.inflate(-10, -10), 2, border_radius=14)
-        start = font.render("ENTER / SPACE", True, WHITE)
+        start = font.render("MULAI", True, WHITE)
         surface.blit(start, start.get_rect(center=button_rect.center))
 
-        tips = ["WASD/Arrow: bergerak", "SPACE / Klik kiri: serang", "Pohon, batu, semak, dan rumah punya collision"]
+        tips = ["Serang musuh dan dapatkan poin tertinggi", "Kalahkan gelombang musuh yang datang", "Upgrade senjata dan pertahananmu", "Bertahan selama mungkin!"]
         for idx, tip in enumerate(tips):
             txt = small.render(tip, True, (58, 50, 42))
             surface.blit(txt, txt.get_rect(center=(center_x, panel.top + 205 + idx * 22)))
